@@ -1,6 +1,3 @@
-bits 16
-org 100h
-
 mov ax, 0b800h
 mov es, ax
 
